@@ -1,6 +1,6 @@
 {
   "name": "budget",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -15,6 +15,7 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.12",
+    "lucide-vue-next": "^0.541.0",
     "tailwindcss": "^4.1.12",
     "vue": "^3.5.18"
   },
